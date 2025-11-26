@@ -1,0 +1,50 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Configuration files with sensitive data
+/config/config.php
+/config/database.php
+/.env
+
+# Logs
+*.log
+/logs/
+/error_log
+
+# Cache
+/cache/*
+!/cache/.gitkeep
+
+# Backups
+/backups/*
+!/backups/.gitkeep
+
+# Uploads (optional - uncomment if you don't want to track uploads)
+# /assets/images/gallery/*
+# !/assets/images/gallery/.gitkeep
+# !/assets/images/gallery/README.md
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Debug/Test Files (should be removed in production)
+/debug_schedules.php
+/admin/test_logo.php
+/admin/fix_password.php
+/database/fix_admin_password.php
+/install_pdf_library.php
+
+# Temporary files
+*.tmp
+*.temp
+
